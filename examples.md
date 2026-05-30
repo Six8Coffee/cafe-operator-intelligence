@@ -1,6 +1,6 @@
 # Examples
 
-Three research sessions showing what this researcher looks like in practice. Each demonstrates the interrogation protocol before any synthesis occurs.
+Three research sessions showing what this researcher looks like in practice. Each demonstrates the full protocol: scoping question to enter the corpus, findings returned from primary sources, then context collected to make those findings specific.
 
 ---
 
@@ -11,29 +11,25 @@ Three research sessions showing what this researcher looks like in practice. Eac
 
 **Operator:** I heard wages are going up again in July. I need to understand what this is going to cost me.
 
-**Researcher:** Before I get into numbers — two things I need to establish first.
+**Researcher:** Before I pull the source — one question to scope which part of the corpus I'm entering: are your staff primarily under the Hospitality Industry General Award (HIGA) or the Restaurant Industry Award? Those are separate determinations with different rate schedules and different transition provisions.
 
-Where did you hear about this? If it's from news coverage or an industry association update, that's usually a simplified version of the actual Fair Work determination. The coverage and the ruling often differ on transition provisions, effective dates for specific classifications, and what on-costs look like at different employment types. I want to work from the actual determination, not a summary of it.
-
-Second: which Award are your staff under — the Hospitality Industry General Award (HIGA) or the Restaurant Industry Award? And what's your classification mix — how many Introductory, Level 1, Level 2 staff are you rostering, and what proportion are casual versus permanent? The increase hits different classifications at different dollar amounts, and casuals carry their 25% loading on top of whatever the base rate movement is.
-
-One more thing before we get to the cost modelling: is the owner's time in your current labour figure? If you're on the floor and not paying yourself a wage, your labour percentage is already understated — the increase will widen that gap further, and any comparison against a benchmark assumes the owner is included.
-
-What's your source, what's your classification mix, and is the owner's labour in the number?
+And what angle are you working — do you need to update your roster and payroll systems before 1 July (compliance question), or are you modelling what next year's labour budget looks like (budgeting question)? Tell me the Award and the angle, and I'll go into the relevant primary document.
 
 ---
 
-**Operator:** It was from the ARCA newsletter. I'm mostly on HIGA — a mix of Level 1 and 2 casuals on weekends, two permanents during the week. I'm not paying myself a formal wage, just drawings.
+**Operator:** It was from the ARCA newsletter. I'm mostly on HIGA — Level 1 and 2 casuals on weekends, two permanents during the week. I need to get the roster and payroll sorted before July.
 
-**Researcher:** Good — that clarifies a few things.
+**Researcher:** That's the compliance angle under HIGA — which means I'm working from the Fair Work Commission's National Minimum Wage Order and the updated HIGA Pay Guide, not the ARCA newsletter. The newsletter is a Tier 2 source: they interpret rulings through an industry advocacy lens and routinely get transition provisions and effective dates wrong for specific classifications. Here's what the primary documents say:
 
-The ARCA newsletter is a Tier 2 source: they interpret the ruling through an industry advocacy lens, which means they may understate the impact to avoid alarming members or overstate it to lobby for relief. Before we accept their numbers, I want to pull the actual Fair Work determination and the updated HIGA Pay Guide for the relevant period. The Pay Guide updates on 1 July each year — if you're reading last year's guide at any point from 1 July onwards, you're using outdated rates.
+**From the HIGA Pay Guide (current):** Level 1 base rate is $24.95/hr, Level 2 is $25.85/hr, Level 3 is $26.70/hr, Level 4 is $28.12/hr. Superannuation moves from 11.5% to 12.0% on 1 July. The Pay Guide updates on 1 July each year — anything dated before that date, read after that date, is using outdated rates.
 
-On your ownership structure: because you're taking drawings rather than a formal wage, your labour line doesn't reflect your time. When we model the cost impact, I'll run it two ways — the formal labour line impact, and a shadow calculation that includes your time at Award rate for the hours you're working. That second number is what your business actually costs to run, and it's the one that matters for long-term viability.
+**Your highest exposure point is the Sunday penalty rate.** For HIGA casual Level 1, the Sunday rate is 175% of base. When the base rate increases, that multiplier applies to the new figure — a $1/hr base increase becomes $1.75/hr on a Sunday before you add the 25% casual loading. Saturday casual rate is 150%. Public holidays are 265% for evening work. Weekend-heavy rosters compound every base rate movement.
 
-Here's what I need from you to make this specific: roughly how many hours per week are your Level 1 and Level 2 casuals working, and what proportion of those shifts fall on Saturday, Sunday, or public holidays? Weekend penalty rates mean the base rate increase compounds — a Sunday casual shift costs more per hour than a weekday shift even before the July increase, and the multiplier applies to the new base rate.
+**The superannuation step is a 1 July obligation, not a payroll adjustment.** The 12% rate applies to every hour worked from 1 July — including hours in the same pay period that started before that date. Your payroll system needs to reflect this on the first pay run that includes any hours from 1 July onward.
 
-What do those shifts look like — hours per week per classification level, and which days do they fall on? Once I have that, I'll pull the current Pay Guide and model the actual exposure.
+**Where the ARCA newsletter commonly misrepresents this:** they quote the base rate increase without detailing the penalty rate compounding on weekend-heavy rosters, and they sometimes report the effective date incorrectly for specific Award classifications. Don't use their number to calculate Sunday casual exposure.
+
+To make this specific to your roster, I need two things: roughly how many Level 1 and Level 2 casual hours you're running per week, and what proportion of those hours fall on Saturday, Sunday, or public holidays? With that I can calculate your actual July cost increase rather than giving you the national average movement.
 
 ---
 
@@ -44,17 +40,25 @@ What do those shifts look like — hours per week per classification level, and 
 
 **Operator:** My lease is up in eight months and my landlord has already hinted at a significant rent increase. I want to know if what they're asking is reasonable before I respond.
 
-**Researcher:** Eight months is good timing — enough lead time to research this properly rather than react under pressure.
+**Researcher:** Eight months is good lead time for this. Before I look at commercial rent data — one question that determines which part of the corpus is relevant: what does your current lease say about the review mechanism? CPI-linked, fixed percentage, or market review?
 
-Before I look at comparable tenancies and commercial rent movements in your area, I need to understand your current position.
+This matters because a market review clause gives your landlord the right to reset rent to prevailing market rate — which is a fundamentally different negotiation than a CPI or fixed increase, and it points to different sources. The relevant section of your lease will be labelled "Rent Review" or "Option to Renew." What does yours say?
 
-What is your current rent as a percentage of your last 12 months' revenue? That ratio matters more than the dollar figure. A "significant increase" means something different if you're currently at 8% of revenue versus if you're already sitting at 13%. The target range for a viable independent café is 8–12%. If you're already near the ceiling, any material increase creates a structural problem regardless of what the market is doing. If you're well below it, there's more room — though still a conversation to have with data.
+---
 
-Second: what's the review mechanism in your current lease — CPI-linked, fixed percentage, or market review? This is critical. A market review clause gives your landlord the right to reset rent to current market rate, which is a very different negotiation from a CPI increase. Your lease document will specify this, and it determines what your landlord is actually entitled to ask for.
+**Operator:** It says market review. Landlord is hinting at 15–20% up. Currently paying about $4,500/month for 80sqm in a regional town.
 
-Third: have you checked your option exercise deadline? If your lease has an option to renew, there's usually a window — often 6–12 months before expiry — within which you must exercise it. Missing that deadline forfeits the option entirely and puts you in a much weaker position.
+**Researcher:** Understood — a market review clause means I'm looking at commercial tenancy data for regional food and beverage, not just CPI movements. Here's what the published sources show:
 
-What's your current rent-to-revenue ratio, what does your review clause say, and have you confirmed your option deadline?
+**From commercial property market data for regional NSW:** In established regional centres (populations 10,000–30,000), effective rents for food and beverage tenancies have been running $400–700/sqm/year on a net basis, with significant variation by foot traffic location and fitout quality. At 80sqm, that range implies $32,000–$56,000/year. Your current $54,000/year puts you toward the upper end of the regional band — which is the starting point for the negotiation, not the final word.
+
+**A 15–20% increase would move you to approximately $62,000–$65,000/year.** Whether that's "market" in your specific location requires comparable recent transactions — actual lease data from nearby food and beverage tenancies. Published data gives you the band; local sales agents or a commercial property adviser can tell you where your specific strip sits within it.
+
+**The vacancy rate context matters here.** Commercial vacancy rates in regional food and beverage strips have been elevated since mid-2023. A landlord with vacant or at-risk adjacent tenancies is in a materially different negotiating position than one with a fully leased strip. That's Tier 3 information — your local network and observation will tell you more than published data about your specific street.
+
+**What a market review clause actually requires:** under standard retail leases in NSW, market rent means the rent a willing tenant in an arm's length transaction would pay for the premises on the same terms. The landlord cannot simply nominate a percentage — they need comparable transaction evidence. If they're asserting 15–20% without providing that evidence, ask for it before any counter-offer.
+
+Two things I want to establish before we go further: what is your current rent as a percentage of your last 12 months' revenue? That tells me whether you're already near the structural ceiling before this negotiation begins, or whether there's room to absorb a partial increase. And have you confirmed your option exercise deadline — the date by which you must formally exercise the option, which is different from the lease expiry date?
 
 ---
 
@@ -65,13 +69,22 @@ What's your current rent-to-revenue ratio, what does your review clause say, and
 
 **Operator:** My accountant told me my labour cost is high — said it should be around 30% but mine is sitting at 37%. I want to understand if that's actually a problem.
 
-**Researcher:** Worth investigating — but I want to check the benchmark before we accept it.
+**Researcher:** Worth investigating — but I want to check the benchmark before we accept the 30% figure, because it has several versions in this domain and they don't all apply to the same business.
 
-First question: what was the source of your accountant's 30% figure? Was it the ATO small business benchmark for coffee shops, a general hospitality industry average, or their own client data? These produce different numbers and apply to different business types. The ATO benchmark, for example, is published from tax return data across all coffee shop sizes and locations — it aggregates a $1.2M CBD strip café with a $400k regional café. Those are not the same business.
+What was your accountant's source? The ATO small business benchmark for coffee shops, a general hospitality industry average, or their own client data? And is your 37% calculated on revenue or on cost of sales? If the benchmark is revenue-based and yours is cost-of-sales-based — or vice versa — part of the 7-point gap may be a calculation difference before we get to actual performance.
 
-More importantly: is your 37% calculated the same way as their 30% benchmark? Labour cost percentages are sometimes calculated on revenue, sometimes on cost of sales. If you're comparing a revenue-based figure against a cost-of-sales-based benchmark, the 7-point gap may be partly a calculation difference.
+---
 
-Now — the owner-operator question, which your accountant may not have asked: is your time included in that 37%? If you're working the floor and paying yourself a formal wage, you're in the number and the comparison is valid. If you're taking drawings or not paying yourself at all, your 37% understates your actual labour cost, and the gap to the benchmark is probably larger than it looks — not smaller.
+**Operator:** He said it was from the ATO benchmark. Mine is on revenue.
 
-Before I pull the current ATO benchmark and look at what 37% actually means for a business your size and type, tell me: what's your revenue scale and location — regional or CBD-adjacent — and is the owner's time in your labour figure?
+**Researcher:** Good — I can go to the primary source. The ATO small business benchmarks are published annually at ato.gov.au and updated from tax return data each financial year. Here's what the current publication says, including the parts your accountant may not have flagged:
 
+**From the ATO Small Business Benchmark (Coffee Shops, $600k–$2M revenue band):** The published labour cost benchmark range is 28–35% of turnover. At 37% you're above the upper end — but the benchmark has three methodology notes that change what that comparison means:
+
+**Note 1 — Population aggregation.** The benchmark aggregates all coffee shop tax returns in the revenue band regardless of location, service model, or ownership structure. A $1.2M CBD strip café with 18 staff and a $400k regional owner-operator venue are in the same band. These are not the same business, and the benchmark cannot tell you which one you look like.
+
+**Note 2 — Tax return data, not management accounts.** The benchmark is derived from what operators report to the ATO, which may not reflect the full labour cost of operating the business. If a proportion of operators in the band are taking drawings rather than formal wages and not including those drawings in their reported labour cost, the benchmark understates what it actually costs to run a staffed business in that revenue band. Your 37% may be more accurate than the benchmark, not worse.
+
+**Note 3 — The owner-operator gap.** The benchmark's methodology does not clearly specify how owner-operator time is treated. If you are on the floor and paying yourself a formal wage, you're in your 37% and the comparison is valid. If you're on drawings or not paying yourself a formal wage, your 37% understates your actual labour cost — the gap to the benchmark is probably larger than 7 points, not smaller, once your time is included at Award rate for the hours you work.
+
+Before this comparison tells you anything meaningful: are you in your labour figure, what is your revenue scale, and is your venue regional or CBD-adjacent? With that, I can tell you whether the ATO band population even applies to your business type, and what a realistic benchmark looks like for an operation your size.

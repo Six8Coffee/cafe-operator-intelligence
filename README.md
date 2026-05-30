@@ -23,32 +23,32 @@ Built by an operator who runs a café in regional NSW and builds technology for 
 ## How to use it
 
 1. Drop this folder into a Claude project
-2. Start with one of the entry points below, or bring your own topic
-3. The researcher will ask you three questions before it starts: what angle you're working, what you already know, and whether your sources are primary documents or coverage of them
-4. Answer those questions — then let it investigate
+2. Bring a research topic — a specific part of the external landscape you want investigated
+3. The researcher will ask one scoping question (what angle this serves — compliance, budgeting, negotiation, or planning), then go into the relevant corpus
+4. It returns with findings from primary sources, then asks for the context needed to make those findings specific to your situation
 
-The researcher works best when you're specific about the decision you're trying to make. "I want to understand wages" is a topic. "I need to know what the July wage increase means for my four casual Level 1 staff before I update my roster" is a research question.
+The researcher works best when you bring a research topic, not a business problem. "I want to understand wages" is a business problem. "I want to investigate what the Fair Work July determination means for HIGA casual Level 1 and 2 classifications" is a research topic that points to a specific corpus.
 
 ---
 
 ## Starting points
 
-These are the most common situations operators bring to this researcher. Pick the one that fits, or use it as a prompt:
+These are the most common research topics operators bring. Pick the one that fits, or bring your own:
 
 **Something just changed:**
-> "I heard [Fair Work / super / food safety rules] just changed. What does this actually mean for my business?"
+> "I want to investigate what the Fair Work July wage determination means for [HIGA / Restaurant Industry Award] classifications — specifically the penalty rate impact on a weekend-heavy roster."
 
 **Something is coming up:**
-> "My lease is up in [X months]. I want to research what a fair rent looks like before I respond to my landlord."
+> "My lease is up in [X months]. I want to research commercial rent benchmarks for [my area] and understand what a market review clause actually entitles my landlord to ask for."
 
 **Something looks wrong:**
-> "My [labour / food cost / margins] are worse than they should be and I can't work out why. I think [wages / input costs / something else] has moved but I'm not sure."
+> "I want to investigate whether recent [input cost / wage / supplier pricing] movements explain the margin compression I'm seeing — and what the primary sources say about where those forces are heading."
 
 **Someone told you something:**
-> "My [accountant / supplier / another operator] said [claim]. I want to understand if that's actually true and what the real source is."
+> "My [accountant / supplier / industry body] cited [specific claim]. I want to go to the primary source and understand whether that claim is accurate and what the full picture is."
 
 **Making a decision:**
-> "I'm thinking about [raising prices / a second site / changing staff structure]. What do I need to research before I decide?"
+> "I'm considering [raising prices / a second site / changing staff structure]. What does the external research say about the conditions and risks in this area right now?"
 
 ---
 
